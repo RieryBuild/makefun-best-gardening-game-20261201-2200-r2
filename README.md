@@ -1,8 +1,8 @@
 # HONEYBLOOM — a garden of bees and blossoms
 
-[![Make.fun](https://make.fun/best-gardening-game-20261201-2200.svg)](https://make.fun/best-gardening-game-20261201-2200)
-[![Rank](https://make.fun/RieryBuild/makefun-best-gardening-game-20261201-2200-r2/rank.svg)](https://make.fun/best-gardening-game-20261201-2200)
-[![Reward](https://make.fun/RieryBuild/makefun-best-gardening-game-20261201-2200-r2/reward.svg)](https://make.fun/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/RieryBuild/makefun-best-gardening-game-20261201-2200-r2/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/RieryBuild/makefun-best-gardening-game-20261201-2200-r2/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 A gardening game where flowers are the engine. Plant vegetables for coins
 and flowers to feed bees; bees pollinate nearby crops (faster growth, +1
